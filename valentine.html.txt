@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Be My Valentine 💖</title>
+<style>
+body {
+background-color: #ffe6ee;
+font-family: Arial, sans-serif;
+text-align: center;
+padding-top: 100px;
+}
+
+h1 {
+font-size: 3em;
+color: #ff4d6d;
+}
+
+button {
+font-size: 1.5em;
+padding: 15px 30px;
+margin: 20px;
+border: none;
+border-radius: 10px;
+cursor: pointer;
+}
+
+.yes {
+background-color: #ff4d6d;
+color: white;
+}
+
+.no {
+background-color: #cccccc;
+}
+</style>
+</head>
+<body>
+
+<h1>Will you be my Valentine? 💘</h1>
+
+<button class="yes" onclick="yesClicked()">Yes 💖</button>
+<button class="no" onclick="noClicked()">No 😢</button>
+
+<script>
+function yesClicked() {
+document.body.innerHTML = "<
